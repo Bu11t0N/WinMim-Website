@@ -1,5 +1,7 @@
 # WinMim Website
 
+**[Visit the website](https://bu11t0n.github.io/WinMim-Website/)** · **[Открыть на русском](https://bu11t0n.github.io/WinMim-Website/ru/)**
+
 The official English and Russian website for [WinMim](https://github.com/Bu11t0N/WinMim), a project that brings the look and feel of Windows XP Luna and Windows 7 Aero to Windows 10 x64.
 
 [Download WinMim](https://github.com/Bu11t0N/WinMim/releases) · [Application documentation](https://github.com/Bu11t0N/WinMim#readme) · [Report an application issue](https://github.com/Bu11t0N/WinMim/issues) · [Discord](https://discord.gg/9Mk74fDccz) · [Telegram](https://t.me/WinMimProject)

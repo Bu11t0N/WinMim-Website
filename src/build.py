@@ -102,7 +102,10 @@ def page(ru):
   <link rel="alternate" hreflang="ru" href="{origin}/ru/">
   <meta property="og:url" content="{url}">
   <meta property="og:image" content="{origin}/assets/images/xp-desktop.webp">
-  <meta property="og:image:alt" content="Windows XP Luna — WinMim">"""
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="{t('Windows XP Luna desktop in WinMim','Рабочий стол Windows XP Luna в WinMim')}">"""
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
