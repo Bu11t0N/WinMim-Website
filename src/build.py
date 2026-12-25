@@ -191,6 +191,7 @@ def page(ru):
   <div>
     {label(t("Download","Скачать"))}
     <h2>WinMim {version} <em>Preview</em></h2>
+    <p>{t("WinMim 4.0 marks a change in our versioning scheme, not four skipped major releases. It continues the fourth development cycle (previously planned as 0.4.x) using Major.Minor.Build with a continuously increasing build number. Preview status remains unchanged.", "WinMim 4.0 отмечает переход на новую схему нумерации, а не пропуск четырёх крупных релизов. Это продолжение четвёртого цикла разработки (ранее 0.4.x) в формате Major.Minor.Build со сквозной нумерацией сборок. Статус Preview сохраняется.")}</p>
     <p>{t("Requires Windows 10 x64, builds 19041–19045, an internet connection and administrator approval. Windows 11 is not supported.", "Нужны Windows 10 x64 сборки 19041–19045, подключение к интернету и права администратора. Windows 11 не поддерживается.")}</p>
     <a class="btn primary" href="{release}">{i("download")}{t("Get Preview on GitHub","Скачать Preview на GitHub")}</a>
     <code>{installer}</code>
