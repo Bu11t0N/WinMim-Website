@@ -1,0 +1,14 @@
+{
+  "version": "0.3.9",
+  "repository": "https://github.com/Bu11t0N/WinMim",
+  "branch": "main",
+  "tag": "v{version}",
+  "installer": "WinMim-Preview-{version}-x64-Setup.exe",
+  "discord": "https://discord.gg/9Mk74fDccz",
+  "telegram": "https://t.me/WinMimProject",
+  "youtube": "",
+  "tiktok": "",
+  "donate": "",
+  "projectPath": "/WinMim-Website/",
+  "siteUrl": ""
+}
