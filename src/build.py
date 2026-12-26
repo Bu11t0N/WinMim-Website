@@ -92,7 +92,7 @@ def page(ru):
         ('docs/SEVEN-IMPLEMENTATION',t('Inside Windows 7 mode','Как устроен режим Windows 7')),
         ('docs/RECOVERY-AND-TROUBLESHOOTING',t('Recovery and troubleshooting','Восстановление и решение проблем')),
         ('docs/DEVELOPMENT',t('Build from source','Сборка из исходного кода'))])
-    socials = [('Discord',cfg['discord']),('Telegram',cfg['telegram']),('GitHub',repo),('YouTube',cfg['youtube']),('TikTok',cfg['tiktok']),(t('Support WinMim','Поддержать WinMim'),cfg['donate'])]
+    socials = [('Discord',cfg['discord']),('Telegram',cfg['telegram']),('GitHub',repo),('YouTube',cfg['youtube']),('TikTok',cfg['tiktok']),(t('Support on Boosty','Поддержать на Boosty'),cfg['donate'])]
     social_html = ''.join(row(url,name) for name,url in socials if url)
     meta = ''
     if origin:
